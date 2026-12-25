@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5f2">
+  <meta name="description" content="A practical, minimal guide to recycling in Voronezh, Russia.">
+  <title>Less Waste — Voronezh Recycling Guide</title>
+  <style>
+    :root{--bg:#f5f5f2;--ink:#171916;--muted:#777b73;--line:#dfe1da;--green:#496b50;--max:1180px}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif;letter-spacing:-.025em}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
+    header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .brand{font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+    nav{display:flex;gap:28px;font-size:12px;color:#62665f}
+    nav a:hover,.text-link:hover{color:var(--green)}
+    .hero{padding:112px 0 96px;min-height:600px;display:flex;flex-direction:column;justify-content:center}
+    .eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.18em;color:var(--green);font-weight:700}
+    h1{font-size:clamp(64px,11vw,142px);line-height:.88;letter-spacing:-.085em;font-weight:650;margin:28px 0 26px;max-width:950px}
+    h1 span{color:#8a9085}
+    .intro{font-size:clamp(18px,2.1vw,24px);line-height:1.45;letter-spacing:-.04em;color:#555a52;max-width:540px}
+    .hero-bottom{display:flex;justify-content:space-between;align-items:end;margin-top:78px;color:var(--muted);font-size:12px}
+    .scroll{display:flex;gap:10px;align-items:center}
+    .dot{width:7px;height:7px;background:var(--green);border-radius:50%}
+    section{padding:92px 0;border-top:1px solid var(--line)}
+    .section-head{display:grid;grid-template-columns:1fr 2fr;gap:36px;margin-bottom:48px}
+    .kicker{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+    h2{font-size:clamp(36px,5.4vw,68px);line-height:.98;letter-spacing:-.07em;font-weight:600;margin:0;max-width:760px}
+    .lead{font-size:18px;line-height:1.5;color:#62665f;max-width:620px;margin:22px 0 0}
+    .place{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:start}
+    .place-card{background:#e9ebe5;border-radius:4px;padding:34px;min-height:300px;display:flex;flex-direction:column;justify-content:space-between}
+    .place-mark{font-size:11px;text-transform:uppercase;letter-spacing:.15em;color:var(--green)}
+    .place-card h3{font-size:clamp(34px,4vw,52px);line-height:.98;letter-spacing:-.07em;margin:40px 0 18px;font-weight:600}
+    .place-card p{color:#646a60;line-height:1.5;margin:0;max-width:380px}
+    .details{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+    .detail{padding:18px 0;border-bottom:1px solid var(--line)}
+    .detail small{display:block;color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.15em;margin-bottom:9px}
+    .detail strong{font-size:16px;line-height:1.4;font-weight:550}
+    .note{font-size:12px;line-height:1.5;color:var(--muted);margin-top:22px}
+    .materials{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+    .material{min-height:178px;padding:24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .number{font-size:11px;color:var(--green);letter-spacing:.1em}
+    .material h3{font-size:23px;letter-spacing:-.05em;margin:34px 0 8px;font-weight:550}
+    .material p{font-size:13px;color:var(--muted);line-height:1.45;margin:0}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:30px}
+    .step{border-top:1px solid #aeb4a8;padding-top:18px}
+    .step b{font-size:12px;color:var(--green);font-weight:600}
+    .step h3{font-size:21px;letter-spacing:-.05em;margin:28px 0 10px}
+    .step p{font-size:14px;line-height:1.55;color:#696e66;margin:0}
+    .restrictions{display:grid;grid-template-columns:1fr 2fr;gap:40px}
+    .restriction-list{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .restriction{padding:20px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.45}
+    .restriction span{display:block;color:var(--muted);font-size:12px;margin-top:6px}
+    .impact{background:#20251f;color:#f5f5f2;padding:88px 0;border:0}
+    .impact .kicker{color:#a7b5a2}
+    .impact h2{max-width:900px}
+    .impact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:64px}
+    .impact-grid div{border-top:1px solid #4b554a;padding-top:18px}
+    .impact-grid strong{font-size:22px;letter-spacing:-.04em;font-weight:550}
+    .impact-grid p{font-size:14px;line-height:1.5;color:#b8beb5;max-width:270px}
+    .closing{padding:110px 0 90px}
+    .closing h2{font-size:clamp(48px,8vw,100px);max-width:900px}
+    .closing p{font-size:18px;line-height:1.5;color:#646a60;max-width:540px;margin-top:28px}
+    .button{display:inline-flex;margin-top:24px;padding:14px 20px;border-radius:100px;background:#20251f;color:white;font-size:12px;letter-spacing:.02em;transition:transform .2s}
+    .button:hover{transform:translateY(-2px)}
+    footer{border-top:1px solid var(--line);padding:24px 0 34px;display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:11px;line-height:1.5}
+    .text-link{text-decoration:underline;text-decoration-color:#aab0a6;text-underline-offset:3px}
+    @media(max-width:760px){
+      .wrap{width:min(100% - 36px,var(--max))}header{height:64px}nav{gap:14px;font-size:10px}.hero{padding:90px 0 70px;min-height:520px}.hero-bottom{margin-top:60px}
+      section{padding:68px 0}.section-head,.place,.restrictions{grid-template-columns:1fr;gap:22px}.materials{grid-template-columns:repeat(2,1fr)}.material{min-height:155px;padding:18px}.material h3{font-size:20px;margin-top:28px}.steps{grid-template-columns:repeat(2,1fr);row-gap:36px}.impact-grid{grid-template-columns:1fr;gap:24px;margin-top:42px}.details{grid-template-columns:1fr 1fr}.closing{padding:80px 0}footer{flex-direction:column}
+    }
+    @media(max-width:420px){nav a:nth-child(3){display:none}.materials{grid-template-columns:1fr 1fr}.restriction-list{grid-template-columns:1fr}.hero-bottom{align-items:start;gap:20px;flex-direction:column}}
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="#">LESS / WASTE</a>
+    <nav aria-label="Main navigation">
+      <a href="#where">Where</a><a href="#what">What</a><a href="#how">How</a><a href="#why">Why</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <section class="hero" style="border:0">
+        <div class="eyebrow">A local guide · Voronezh, Russia</div>
+        <h1>Waste less.<br><span>Live more.</span></h1>
+        <p class="intro">Recycling is not a complicated lifestyle. It is a small, thoughtful habit — and a better way to care for the place we call home.</p>
+        <div class="hero-bottom">
+          <span>YOUR EVERYDAY GUIDE TO RECYCLING</span>
+          <span class="scroll"><i class="dot"></i> SCROLL TO EXPLORE</span>
+        </div>
+      </section>
+
+      <section id="where">
+        <div class="section-head">
+          <div class="kicker">01 / Find a drop-off point</div>
+          <div><h2>Start close<br>to home.</h2><p class="lead">One place to begin: a dedicated eco-centre in the centre of Voronezh. It accepts more than 50 types of recyclables and reusable items.</p></div>
+        </div>
+        <div class="place">
+          <div class="place-card">
+            <div class="place-mark">RECYCLING & REUSE · VORONEZH</div>
+            <div>
+              <h3>Eco-centre<br>“Sobirator”</h3>
+              <p>Bring sorted materials, give useful items a second life, and check the current acceptance rules before your visit.</p>
+            </div>
+          </div>
+          <div>
+            <div class="details">
+              <div class="detail"><small>Address</small><strong>24V Koltsovskaya Street,<br>“Vinзавод” creative space</strong></div>
+              <div class="detail"><small>Opening hours</small><strong>Thursday–Sunday<br>12:00–20:00</strong></div>
+              <div class="detail"><small>Accepted</small><strong>50+ types of recyclables<br>and reusable items</strong></div>
+              <div class="detail"><small>Before you go</small><strong>Check the latest list<br>and preparation rules</strong></div>
+            </div>
+            <p class="note">Opening hours and accepted materials may change. Always confirm details on the <a class="text-link" href="https://sobirator.ru/ekocentr/sobirator-voronezh/" target="_blank" rel="noopener">official Sobirator page</a> before travelling.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="what">
+        <div class="section-head">
+          <div class="kicker">02 / What can you bring?</div>
+          <div><h2>Give materials<br>a second life.</h2><p class="lead">These are common recyclable categories. The exact list depends on the collection point — check its rules before bringing anything.</p></div>
+        </div>
+        <div class="materials">
+          <article class="material"><span class="number">01</span><h3>Paper</h3><p>Office paper, newspapers and magazines.</p></article>
+          <article class="material"><span class="number">02</span><h3>Cardboard</h3><p>Clean boxes and corrugated cardboard.</p></article>
+          <article class="material"><span class="number">03</span><h3>Plastic</h3><p>Accepted bottles, containers and packaging.</p></article>
+          <article class="material"><span class="number">04</span><h3>Glass</h3><p>Glass bottles and jars, where accepted.</p></article>
+          <article class="material"><span class="number">05</span><h3>Metal</h3><p>Aluminium cans and other accepted metal packaging.</p></article>
+          <article class="material"><span class="number">06</span><h3>Useful items</h3><p>Books, clothes and other reusable things for donation, if accepted.</p></article>
+        </div>
+      </section>
+
+      <section id="how">
+        <div class="section-head">
+          <div class="kicker">03 / Prepare your items</div>
+          <div><h2>Good recycling<br>starts at home.</h2><p class="lead">A few simple steps help keep materials clean, safe and ready for sorting.</p></div>
+        </div>
+        <div class="steps">
+          <article class="step"><b>STEP 01</b><h3>Empty</h3><p>Remove all food, liquid and other contents from containers.</p></article>
+          <article class="step"><b>STEP 02</b><h3>Clean</h3><p>Rinse packaging when needed. Make sure it is dry before storing.</p></article>
+          <article class="step"><b>STEP 03</b><h3>Separate</h3><p>Sort paper, plastic, glass and metal into different groups.</p></article>
+          <article class="step"><b>STEP 04</b><h3>Compact</h3><p>Flatten cardboard and plastic bottles to save space.</p></article>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-head">
+          <div class="kicker">04 / Important restrictions</div>
+          <div><h2>Keep it clean.<br>Keep it safe.</h2><p class="lead">A recycling bin is not a place for mixed household rubbish. Incorrect items can contaminate a whole batch.</p></div>
+        </div>
+        <div class="restrictions">
+          <div class="kicker">Please remember</div>
+          <div class="restriction-list">
+            <div class="restriction">No food or liquid residue<span>Dirty packaging may not be accepted.</span></div>
+            <div class="restriction">No mixed-material items<span>Separate parts when possible; check local rules.</span></div>
+            <div class="restriction">No hazardous waste<span>Batteries, chemicals and electronics need special collection points.</span></div>
+            <div class="restriction">No unapproved items<span>Do not assume every type of plastic, glass or paper is accepted.</span></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="impact" id="why">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">05 / Why recycle?</div>
+          <div><h2>Small actions.<br>Long-term impact.</h2><p class="lead" style="color:#b8beb5">Recycling is one practical part of a more responsible relationship with the environment.</p></div>
+        </div>
+        <div class="impact-grid">
+          <div><strong>Save resources</strong><p>Recycling gives materials another use and reduces the need for some raw resources.</p></div>
+          <div><strong>Reduce landfill waste</strong><p>Separating recyclables keeps useful materials out of the general waste stream.</p></div>
+          <div><strong>Protect our city</strong><p>Cleaner habits help make Voronezh a more thoughtful and pleasant place to live.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <section class="closing">
+        <div class="eyebrow">A message to Voronezh</div>
+        <h2>The future is not disposable.</h2>
+        <p>Start with one bottle. One paper bag. One better decision. Sort your waste, check local collection rules, and encourage others to do the same.</p>
+        <a class="button" href="https://sobirator.ru/ekocentr/sobirator-voronezh/" target="_blank" rel="noopener">Plan your recycling visit ↗</a>
+      </section>
+    </div>
+  </main>
+
+  <footer class="wrap">
+    <span>LESS / WASTE — AN ECO-GUIDE TO VORONEZH</span>
+    <span>Local information checked against Sobirator’s published listing. Confirm details before visiting.</span>
+  </footer>
+</body>
+</html>
